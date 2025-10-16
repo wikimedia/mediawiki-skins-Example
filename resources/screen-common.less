@@ -5,7 +5,7 @@
 // Page layout
 
 #mw-wrapper {
-	max-width: @width;
+	max-width: @max-width-wrapper;
 	margin: 0 auto;
 	position: relative;
 	padding: 1em;
@@ -85,7 +85,7 @@ pre {
 
 // Footer
 .mw-footer {
-	border-top: 1px solid @border;
+	border-top: @border-base;
 
 	// stylelint-disable-next-line no-descending-specificity
 	ul {

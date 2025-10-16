@@ -84,5 +84,8 @@
 			"+ext.echo.styles.badge": "resources/extensions/echo.styles.badge.less"
 		}
 	},
+	"SkinLessImportPaths": {
+		"example": "resources/mediawiki.less"
+	},
 	"manifest_version": 2
 }
